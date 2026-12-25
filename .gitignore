@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+models/*.pkl
+models/model_metadata.json
+data/*.sqlite3
+.env
+.DS_Store
